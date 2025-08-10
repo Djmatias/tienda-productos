@@ -1,0 +1,50 @@
+{
+  "Celulares": [
+    {
+      "id": "c01",
+      "nombre": "Smartphone XYZ",
+      "descripcion": "Pantalla 6.5\", cámara 48MP, 128GB.",
+      "precio": 350.99,
+      "imagen": "https://via.placeholder.com/200x140?text=Celular+XYZ"
+    },
+    {
+      "id": "c02",
+      "nombre": "Smartphone ABC",
+      "descripcion": "Pantalla 6.1\", cámara 12MP, 64GB.",
+      "precio": 249.50,
+      "imagen": "https://via.placeholder.com/200x140?text=Celular+ABC"
+    }
+  ],
+  "Laptops": [
+    {
+      "id": "l01",
+      "nombre": "Laptop Gamer Pro",
+      "descripcion": "16GB RAM, GTX 1660Ti, 512GB SSD.",
+      "precio": 1200.00,
+      "imagen": "https://via.placeholder.com/200x140?text=Laptop+Gamer+Pro"
+    },
+    {
+      "id": "l02",
+      "nombre": "Laptop Ultraligera",
+      "descripcion": "8GB RAM, Intel i5, 256GB SSD.",
+      "precio": 850.75,
+      "imagen": "https://via.placeholder.com/200x140?text=Laptop+Ultraligera"
+    }
+  ],
+  "Accesorios": [
+    {
+      "id": "a01",
+      "nombre": "Auriculares Bluetooth",
+      "descripcion": "Con cancelación de ruido y 20h de batería.",
+      "precio": 75.20,
+      "imagen": "https://via.placeholder.com/200x140?text=Auriculares+Bluetooth"
+    },
+    {
+      "id": "a02",
+      "nombre": "Cargador Rápido USB-C",
+      "descripcion": "Carga rápida 65W compatible con varios dispositivos.",
+      "precio": 35.00,
+      "imagen": "https://via.placeholder.com/200x140?text=Cargador+USB-C"
+    }
+  ]
+}
